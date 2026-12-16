@@ -105,7 +105,9 @@ import idenfyviews
         IdenfyCommonColors.idenfyGradientColor2V2 = UIColor(hexString: idenfyColorButton)
         
         IdenfyToolbarUISettingsV2.idenfyDefaultToolbarBackIconTintColor = UIColor(hexString: idenfyColorMain)
-        IdenfyToolbarUISettingsV2.idenfyDefaultToolbarLogoIconTintColor = UIColor(hexString: idenfyColorMain)
+        IdenfyToolbarUISettingsV2.idenfyDefaultToolbarLogoIconTintColor = .black
+        IdenfyToolbarUISettingsV2.idenfyLogoWidth = 101
+        IdenfyToolbarUISettingsV2.idenfyLogoHeight = 16
         
         IdenfyToolbarUISettingsV2.idenfyLanguageSelectionToolbarLanguageSelectionIconTintColor = UIColor(hexString: idenfyColorMain)
         IdenfyToolbarUISettingsV2.idenfyLanguageSelectionToolbarCloseIconTintColor = UIColor(hexString: idenfyColorMain)

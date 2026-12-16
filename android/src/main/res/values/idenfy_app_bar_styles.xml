@@ -10,9 +10,7 @@
     </style>
 
     <style name="idenfyAppBarLayoutIdenfyLogoStyle">
-        <item name="android:tint">
-            @color/idenfyBlack
-        </item>
+        <item name="android:tint">@null</item>
     </style>
 
     <style name="idenfyAppBarLayoutLanguageSelectionButtonStyle">
